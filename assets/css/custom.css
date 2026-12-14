@@ -1,0 +1,137 @@
+/* Hud- og fotterapeut Valerija Semcenko – supplerende stiler */
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+section[id] { scroll-margin-top: 5.5rem; }
+
+#innhold:focus { outline: none; }
+
+/* Hopp til innhold */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: .75rem 1.25rem;
+  border-radius: .75rem;
+  background: #1F2D2C;
+  color: #F6F3EF;
+  font-weight: 600;
+  text-decoration: none;
+  transition: top .15s ease;
+}
+.skip-link:focus { top: 1rem; }
+
+/* Synlig fokus */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid #D9A68C;
+  outline-offset: 3px;
+  border-radius: .5rem;
+}
+
+/* Navigasjon */
+.nav-link {
+  display: inline-flex;
+  padding: .5rem .875rem;
+  border-radius: 9999px;
+  font-size: .9375rem;
+  font-weight: 500;
+  color: #1F2D2C;
+  text-decoration: none;
+  transition: background-color .15s ease, color .15s ease;
+}
+.nav-link:hover { background: #E4EEEC; color: #255854; }
+
+.mobile-link {
+  display: block;
+  padding: .875rem 1rem;
+  border-radius: .75rem;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  color: #1F2D2C;
+  text-decoration: none;
+}
+.mobile-link:hover { background: #E4EEEC; color: #255854; }
+
+.footer-link {
+  color: #2F6F6A;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 500;
+}
+.footer-link:hover { color: #1F2D2C; }
+
+/* Juridiske dialoger */
+.legal-dialog {
+  width: calc(100% - 2rem);
+  max-width: 44rem;
+  margin: auto;
+  max-height: 88vh;
+  padding: 0;
+  border: 0;
+  border-radius: 1.5rem;
+  background: #ffffff;
+  color: #1F2D2C;
+  box-shadow: 0 25px 60px -15px rgba(31, 45, 44, .45);
+  overflow: hidden;
+}
+.legal-dialog::backdrop { background: rgba(31, 45, 44, .6); }
+.legal-dialog__inner {
+  display: flex;
+  flex-direction: column;
+  max-height: 88vh;
+}
+.dialog-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(31, 45, 44, .15);
+  background: #F6F3EF;
+  color: #1F2D2C;
+  cursor: pointer;
+}
+.dialog-close:hover { background: #E4EEEC; }
+
+.legal-text h3 {
+  margin-top: 1.5rem;
+  font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1F2D2C;
+}
+.legal-text p {
+  margin-top: .5rem;
+  line-height: 1.65;
+  color: rgba(31, 45, 44, .85);
+}
+.legal-text a {
+  color: #2F6F6A;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+body:has(dialog[open]) { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

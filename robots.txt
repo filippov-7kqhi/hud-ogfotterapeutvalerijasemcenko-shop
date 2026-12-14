@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hud-ogfotterapeutvalerijasemcenko.shop/sitemap.xml
